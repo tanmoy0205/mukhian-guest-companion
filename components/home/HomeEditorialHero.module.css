@@ -1,0 +1,107 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  height: clamp(320px, 45vw, 520px);
+  overflow: hidden;
+  border-radius: var(--radius-feature);
+  background-color: var(--color-charcoal);
+  display: flex;
+  align-items: flex-end;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    height: clamp(380px, 42vw, 500px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    height: clamp(420px, 38vw, 540px);
+  }
+}
+
+@media (min-width: 1440px) {
+  .hero {
+    height: clamp(480px, 32vw, 580px);
+  }
+}
+
+.image {
+  object-fit: cover;
+  object-position: 50% 48%;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    var(--color-overlay-forest-strong) 0%,
+    var(--color-overlay-forest-low) 52%,
+    var(--color-overlay-forest-soft) 100%
+  );
+  pointer-events: none;
+}
+
+.overlayContent {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .overlayContent {
+    padding: var(--space-6) var(--space-8);
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-6);
+  }
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  max-width: 52ch;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-golden-sun);
+}
+
+.headline {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.8vw, 4rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  color: var(--color-on-primary);
+}
+
+.supporting {
+  margin: 8px 0 0;
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 44ch;
+}
+
+.signature {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  color: rgba(255, 255, 255, 0.78);
+  flex-shrink: 0;
+}

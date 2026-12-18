@@ -1,0 +1,60 @@
+.toastWrap {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--bottom-nav-height) + var(--space-4) + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: 60;
+  width: min(calc(100vw - 32px), 380px);
+}
+
+@media (min-width: 768px) {
+  .toastWrap {
+    bottom: var(--space-6);
+  }
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-text-primary);
+  color: var(--color-surface);
+  box-shadow: var(--shadow-modal);
+  font-size: var(--text-supporting-size);
+  font-weight: 500;
+}
+
+.iconSuccess {
+  color: var(--color-success-bright);
+  flex-shrink: 0;
+}
+
+.iconError {
+  color: var(--color-error-bright);
+  flex-shrink: 0;
+}
+
+.message {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.closeBtn {
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.closeBtn:hover {
+  color: var(--color-surface);
+}

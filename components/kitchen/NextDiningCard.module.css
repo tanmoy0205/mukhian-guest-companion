@@ -1,0 +1,72 @@
+.cardLink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-card);
+  background-color: var(--color-soft-peach);
+  border: 1px solid var(--color-border);
+  text-decoration: none;
+  color: var(--color-text-primary);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.cardLink:hover {
+  background-color: var(--color-soft-peach-hover);
+  border-color: var(--color-kitchen-border);
+}
+
+.iconWrap {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  color: var(--color-kitchen-foreground);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconWrapOpen {
+  color: var(--color-success);
+}
+
+.body {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.kicker {
+  display: block;
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  font-weight: 600;
+  color: var(--color-kitchen-foreground);
+}
+
+.kickerOpen {
+  color: var(--color-success);
+}
+
+.headline {
+  display: block;
+  margin: 2px 0 0;
+  font-size: var(--text-card-heading-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.detail {
+  display: block;
+  margin: 2px 0 0;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+.chevron {
+  color: var(--color-kitchen-foreground);
+  flex-shrink: 0;
+}

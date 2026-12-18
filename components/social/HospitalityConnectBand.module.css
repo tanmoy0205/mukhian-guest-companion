@@ -1,0 +1,43 @@
+.band {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.socialCol {
+  min-width: 0;
+}
+
+.reviewCol {
+  min-width: 0;
+  display: flex;
+}
+
+.reviewCol > * {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .band {
+    gap: var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .band {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: var(--space-6);
+    align-items: stretch;
+  }
+
+  .socialCol {
+    grid-column: span 7;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .reviewCol {
+    grid-column: span 5;
+  }
+}

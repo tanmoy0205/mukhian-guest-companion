@@ -1,0 +1,79 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-card-sm);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.cardHighlighted {
+  background-color: var(--color-soft-peach);
+  border-color: var(--color-kitchen-border);
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.mealTitle {
+  margin: 0;
+  font-size: var(--text-card-heading-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.statusText {
+  font-size: var(--text-supporting-size);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.statusOpen {
+  color: var(--color-success);
+}
+
+.statusNext {
+  color: var(--color-kitchen-foreground);
+}
+
+.timeWindow {
+  margin: 0;
+  font-size: var(--text-body-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.timeWindowHighlighted {
+  color: var(--color-kitchen-foreground);
+}
+
+.meta {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .card {
+    gap: var(--space-2);
+    padding: var(--space-4);
+    border-radius: var(--radius-card);
+  }
+}

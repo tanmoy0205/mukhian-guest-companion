@@ -1,0 +1,70 @@
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-card-sm);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: var(--text-supporting-size);
+  line-height: var(--text-supporting-line);
+  color: var(--color-text-primary);
+}
+
+.toneInfo {
+  background-color: var(--color-primary-subtle);
+  border-color: var(--color-primary-border);
+}
+
+.toneSuccess {
+  background-color: var(--color-success-subtle);
+  border-color: var(--color-success-border);
+}
+
+.toneWarning {
+  background-color: var(--color-warning-subtle);
+  border-color: var(--color-warning-border);
+}
+
+.toneError {
+  background-color: var(--color-error-subtle);
+  border-color: var(--color-error-border);
+}
+
+.icon {
+  margin-top: 2px;
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+}
+
+.iconInfo {
+  color: var(--color-primary);
+}
+
+.iconSuccess {
+  color: var(--color-success);
+}
+
+.iconWarning {
+  color: var(--color-warning);
+}
+
+.iconError {
+  color: var(--color-error);
+}
+
+.textGroup {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.title {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.detail {
+  margin: 2px 0 0;
+  color: var(--color-text-secondary);
+}

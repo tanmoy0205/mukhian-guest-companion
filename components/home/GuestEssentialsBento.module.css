@@ -1,0 +1,339 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  color: var(--color-text-primary);
+}
+
+.bentoGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.kitchenCard,
+.wifiCard,
+.guideCard,
+.exploreCard {
+  min-width: 0;
+  min-height: 156px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  text-decoration: none;
+  transition:
+    transform var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.kitchenCard:hover,
+.wifiCard:hover,
+.guideCard:hover,
+.exploreCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.kitchenCard {
+  min-height: 212px;
+  display: flex;
+  align-items: flex-end;
+  background-color: var(--color-soft-peach);
+  color: var(--color-text-primary);
+}
+
+.kitchenBody {
+  width: 100%;
+  min-height: 100%;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.kitchenBadge {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-card-sm);
+  background-color: rgba(255, 255, 255, 0.72);
+  color: var(--color-kitchen-foreground);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kitchenKicker {
+  margin: 0 0 var(--space-1);
+  color: var(--color-kitchen-foreground);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.kitchenTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+.kitchenDescription {
+  max-width: 36ch;
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-supporting-size);
+  line-height: var(--text-supporting-line);
+  color: var(--color-text-secondary);
+}
+
+.kitchenAction {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-kitchen-foreground);
+  font-size: var(--text-supporting-size);
+  font-weight: 700;
+}
+
+.wifiCard,
+.guideCard {
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  color: var(--color-text-primary);
+}
+
+.wifiCard {
+  background-color: var(--color-soft-sky);
+  --tile-foreground: var(--color-wifi-foreground);
+}
+
+.guideCard {
+  background-color: var(--color-warm-sand);
+  --tile-foreground: var(--color-guide-foreground);
+}
+
+.utilityTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.wifiBadge,
+.guideBadge {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-card-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 0.72);
+  color: var(--tile-foreground);
+}
+
+.kickerLabel {
+  color: var(--tile-foreground);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.utilityText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.utilityTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+.utilityDescription {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  line-height: var(--text-supporting-line);
+  color: var(--color-text-secondary);
+}
+
+.utilityAction {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--tile-foreground);
+  font-size: var(--text-supporting-size);
+  font-weight: 700;
+}
+
+.exploreCard {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.exploreMedia {
+  position: absolute;
+  inset: 0;
+}
+
+.exploreImage {
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.exploreCard:hover .exploreImage {
+  transform: scale(1.03);
+}
+
+.exploreScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    var(--color-overlay-forest-strong),
+    var(--color-overlay-forest-soft)
+  );
+}
+
+.exploreBody {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: var(--space-4);
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.exploreBadge {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-card-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 0.16);
+  color: var(--color-golden-sun);
+}
+
+.exploreText {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.exploreKicker {
+  color: var(--color-golden-sun);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.exploreTitle {
+  color: var(--color-on-primary);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.exploreAction {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: var(--text-supporting-size);
+}
+
+@media (min-width: 375px) {
+  .bentoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kitchenCard {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 768px) {
+  .bentoGrid {
+    gap: var(--space-4);
+  }
+
+  .kitchenCard {
+    min-height: 248px;
+  }
+
+  .wifiCard,
+  .guideCard,
+  .exploreCard {
+    min-height: 178px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .bentoGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(174px, 1fr));
+    gap: var(--space-4);
+  }
+
+  .kitchenCard {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+    min-height: 366px;
+  }
+
+  .wifiCard {
+    grid-column: 3 / span 2;
+    grid-row: 1;
+  }
+
+  .exploreCard {
+    grid-column: 3;
+    grid-row: 2;
+  }
+
+  .guideCard {
+    grid-column: 4;
+    grid-row: 2;
+  }
+}

@@ -1,0 +1,186 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .stack {
+    gap: var(--space-8);
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: var(--space-6);
+  }
+}
+
+.card {
+  padding: var(--space-5);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.hostCard {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary-hover);
+  color: var(--color-on-primary);
+}
+
+.hostCard .cardHeader {
+  border-bottom-color: rgba(255, 255, 255, 0.18);
+}
+
+.hostCard .iconCircle {
+  background-color: rgba(231, 188, 101, 0.16);
+  color: var(--color-golden-sun);
+}
+
+.hostCard .cardTitle,
+.hostCard .phoneValue {
+  color: var(--color-on-primary);
+}
+
+.hostCard .cardSubtitle,
+.hostCard .metaLabel {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.hostCard .hostCallAction {
+  background-color: var(--color-golden-sun);
+  border-color: var(--color-golden-sun);
+  color: var(--color-charcoal);
+}
+
+.hostCard .hostCallAction:hover {
+  background-color: var(--color-heritage-gold);
+  border-color: var(--color-heritage-gold);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.iconCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary-subtle);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: var(--text-card-heading-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.cardSubtitle {
+  margin: 2px 0 0;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+.metaLabel {
+  margin: 0 0 4px;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+.phoneValue {
+  margin: 0;
+  font-size: var(--text-page-heading-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.actionsStack {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.linksList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.linkItem {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.linkItem:last-child {
+  border-bottom: none;
+}
+
+.linkAnchor {
+  min-height: var(--touch-target-min);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.linkAnchor:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.emptyNotice {
+  padding: var(--space-4);
+  border-radius: var(--radius-button);
+  background-color: var(--color-bg-page);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.emptyTitle {
+  margin: 0;
+  font-size: var(--text-body-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.emptyDescription {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  line-height: var(--text-supporting-line);
+  color: var(--color-text-secondary);
+}
+
+.quickLinksRow {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}

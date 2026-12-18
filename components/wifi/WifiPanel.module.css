@@ -1,0 +1,506 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.layout > * {
+  min-width: 0;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.card {
+  min-width: 0;
+  padding: var(--space-5);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.iconCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface-secondary);
+  border: 1px solid var(--color-border);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.cardSubtitle {
+  margin: 2px 0 0;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+.qrShowcase {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-4);
+  border-radius: var(--radius-card-sm);
+  background-color: var(--color-bg-page);
+  border: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.qrQuietZone {
+  max-width: 100%;
+  padding: var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sharp square QR image — no border-radius directly on the QR pattern */
+.qrImage {
+  display: block;
+  width: min(100%, 220px);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 0;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.qrInstructions {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  line-height: var(--text-supporting-line);
+  color: var(--color-text-secondary);
+  max-width: 34ch;
+}
+
+.qrActions {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.qrActionBtn,
+.qrDownloadBtn {
+  min-height: var(--touch-target-min);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-pill);
+  font-family: inherit;
+  font-size: var(--text-supporting-size);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.qrActionBtn {
+  border: 1px solid var(--color-primary-border);
+  background-color: var(--color-surface-secondary);
+  color: var(--color-primary);
+}
+
+.qrActionBtn:hover {
+  background-color: var(--color-primary-subtle-hover);
+}
+
+.qrDownloadBtn {
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.qrDownloadBtn:hover {
+  background-color: var(--color-bg-page);
+  border-color: var(--color-primary-border);
+}
+
+.mobileDivider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-1) 0;
+}
+
+.dividerLine {
+  flex: 1 1 auto;
+  height: 1px;
+  background-color: var(--color-border);
+}
+
+.dividerText {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.fieldBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.fieldLabel {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.fieldRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.fieldValue {
+  margin: 0;
+  font-size: var(--text-section-heading-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  word-break: break-word;
+}
+
+.passwordSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border-radius: var(--radius-card-sm);
+  background-color: var(--color-bg-page);
+  border: 1px solid var(--color-border);
+}
+
+.passwordValue {
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.passwordHint {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+.eyeBtn {
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: inherit;
+  font-size: var(--text-supporting-size);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.eyeBtn:hover {
+  background-color: var(--color-surface-secondary);
+  color: var(--color-primary);
+  border-color: var(--color-primary-border);
+}
+
+.eyeLabel {
+  line-height: 1;
+}
+
+.stepsBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.stepsHeading {
+  margin: 0;
+  font-size: var(--text-body-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.stepsList {
+  margin: 0;
+  padding: 0 0 0 var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-supporting-size);
+  line-height: var(--text-supporting-line);
+  color: var(--color-text-secondary);
+}
+
+.assistCard {
+  padding: var(--space-5);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface-secondary);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) and (max-width: 767px), (min-width: 1024px) {
+  .assistCard {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.assistCopy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.assistTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.assistDesc {
+  margin: 0;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+.assistMeta {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-supporting-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.assistActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.assistLink {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-supporting-size);
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.assistLink:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Tablet layout: two columns, QR ~240-280px */
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6);
+    align-items: start;
+  }
+
+  .mobileDivider {
+    display: none;
+  }
+
+  .qrSection {
+    padding: var(--space-4);
+  }
+
+  .qrShowcase {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .qrQuietZone {
+    padding: var(--space-3);
+  }
+
+  .qrImage {
+    width: min(100%, 248px);
+    height: auto;
+  }
+}
+
+/* Laptop layout: credentials + instructions on left, QR card on right */
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: var(--space-8);
+  }
+
+  .leftColumn {
+    order: 1;
+  }
+
+  .qrSection {
+    order: 2;
+    position: sticky;
+    top: 84px;
+    padding: var(--space-5);
+  }
+
+  .qrShowcase {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .qrQuietZone {
+    padding: var(--space-4);
+  }
+
+  .qrImage {
+    width: min(100%, 268px);
+    height: auto;
+  }
+}
+
+/* Desktop layout: spacious editorial composition, QR ~280-320px */
+@media (min-width: 1440px) {
+  .card {
+    padding: var(--space-6);
+  }
+
+  .qrImage {
+    width: min(100%, 300px);
+    height: auto;
+  }
+}
+
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background-color: var(--color-overlay-charcoal-84);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+}
+
+.modalCard {
+  width: min(100%, 440px);
+  padding: var(--space-5);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-modal);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.modalTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-card-heading-size);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.modalSubtitle {
+  margin: 2px 0 0;
+  font-size: var(--text-supporting-size);
+  color: var(--color-text-secondary);
+}
+
+.modalCloseBtn {
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.modalCloseBtn:hover {
+  background-color: var(--color-surface-secondary);
+}
+
+.modalQrFrame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  border-radius: var(--radius-card-sm);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.qrImageLarge {
+  display: block;
+  width: min(100%, 312px);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 0;
+  object-fit: contain;
+  image-rendering: pixelated;
+}

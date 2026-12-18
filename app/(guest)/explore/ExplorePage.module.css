@@ -1,0 +1,10 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  --color-primary: var(--color-explore-foreground);
+  --color-primary-subtle: var(--color-soft-sage);
+  --color-primary-subtle-hover: var(--color-soft-sage-hover);
+  --color-primary-border: var(--color-mountain-sage);
+  --color-surface-secondary: var(--color-soft-sage);
+}

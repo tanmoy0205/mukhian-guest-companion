@@ -1,0 +1,46 @@
+.shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-page);
+  color: var(--color-text-primary);
+}
+
+.main {
+  flex: 1 1 auto;
+  width: 100%;
+  margin: 0 auto;
+  padding:
+    var(--space-4)
+    var(--gutter-mobile)
+    var(--space-8);
+}
+
+.main:focus {
+  outline: none;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding:
+      var(--space-6)
+      var(--gutter-tablet)
+      var(--space-10);
+  }
+}
+
+@media (min-width: 1024px) {
+  .main {
+    max-width: var(--max-width-laptop);
+    padding:
+      var(--space-8)
+      var(--gutter-desktop)
+      var(--space-12);
+  }
+}
+
+@media (min-width: 1440px) {
+  .main {
+    max-width: var(--max-width-desktop);
+  }
+}
